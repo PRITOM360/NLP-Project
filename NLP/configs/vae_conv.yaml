@@ -1,0 +1,12 @@
+model:
+  type: "conv_vae"
+  latent_dim: 64
+
+training:
+  batch_size: 32
+  epochs: 100
+  learning_rate: 0.0003
+  checkpoint_dir: "results/checkpoints"
+
+data:
+  spectrogram_path: "data/processed/audio_mel.npy"

@@ -1,0 +1,12 @@
+torch
+torchaudio
+librosa
+scikit-learn
+umap-learn
+matplotlib
+seaborn
+sentence-transformers
+transformers
+optuna
+tqdm
+pyyaml

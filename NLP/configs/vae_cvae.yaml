@@ -1,0 +1,14 @@
+model:
+  type: "cvae"
+  latent_dim: 32
+
+training:
+  batch_size: 64
+  epochs: 50
+  learning_rate: 0.001
+  beta: 1.0
+  checkpoint_dir: "results/checkpoints_cvae"
+
+data:
+  path: "data/processed/audio_mfcc.npy"
+  labels_path: "data/processed/genres.npy"

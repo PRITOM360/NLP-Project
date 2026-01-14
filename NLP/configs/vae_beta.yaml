@@ -1,0 +1,13 @@
+model:
+  type: "beta_vae"
+  latent_dim: 32
+
+training:
+  batch_size: 64
+  epochs: 50
+  learning_rate: 0.001
+  beta: 4.0
+  checkpoint_dir: "results/checkpoints_beta"
+
+data:
+  path: "data/processed/audio_mfcc.npy"
